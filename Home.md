@@ -1,7 +1,7 @@
 
 Cartrac is open-source GPS based car tracking device. 
 
-# Device Features;
+**Device Features**
 
 32 Bit ARM Core MCU - STM32F0
 Quectel GPS Module
